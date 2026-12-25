@@ -1,0 +1,5 @@
+:: MSVC (from "x64 Native Tools Command Prompt")
+cl /EHsc /std:c++17 /O2 keychron_caps_rgb.cpp /Fe:keychron_caps_rgb.exe
+
+:: OR MinGW
+g++ -std=c++17 -O2 keychron_caps_rgb.cpp -o keychron_caps_rgb.exe   
